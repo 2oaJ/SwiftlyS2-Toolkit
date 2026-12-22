@@ -2,14 +2,14 @@
 
 A standard-format agent skill for planning, implementing, auditing, and reviewing **SwiftlyS2 C#/.NET plugins**.
 
-The repository root is the skill root: `SKILL.md` is the canonical entry, and all workflow references, templates, and checklists live directly beside it. No vendor-specific adaptation layer is shipped — any coding agent that reads standard `SKILL.md` skills can use it as-is.
+The repository root is the skill root: `SKILL.md` is the canonical entry, and domain references, templates, and checklists live directly beside it. No vendor-specific adaptation layer is shipped — any coding agent that reads standard `SKILL.md` skills can use it as-is.
 
 ## Repository layout
 
 ```text
 SKILL.md                 Canonical skill entry (frontmatter: name, description)
-references/              Workflow and domain references
-assets/                  Templates, checklists, and guides
+references/              Domain references, indexes, and playbooks
+assets/                  Subsystem templates, checklists, and guides
 AGENTS.md                Repository guidance for coding agents
 LICENSE                  MIT
 ```
@@ -39,11 +39,7 @@ Invoke the skill by its name `swiftlys2-toolkit` whenever working on SwiftlyS2 p
 Use swiftlys2-toolkit to audit this plugin's RuntimeLoop and fix the confirmed lifecycle issues.
 ```
 
-The skill routes work to three canonical workflow references:
-
-- `references/edit-workflow.md` for direct implementation
-- `references/plan-workflow.md` for method-level planning
-- `references/audit-workflow.md` for systematic review and risk discovery
+The skill loads core SwiftlyS2 invariants from `SKILL.md` and pulls targeted references (`references/*`) and templates (`assets/*`) on demand.
 
 ## Public reference sources
 

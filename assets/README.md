@@ -80,11 +80,6 @@
 - `../references/swiftlys2-performance-optimization-playbook.md`
   - 高频 Hook、玩家运行态、GC、采样缓冲、后台队列、地图初始化、native interop 的优化决策手册
 
-## 工作流模板
-
-- `workflows/planning/method-level-plan-template.md`
-- `workflows/audit/audit-report-template.md`
-
 ## 迁移说明（旧路径 -> 新路径）
 
 - `swiftlys2-partial-plugin-template.cs.md` -> `development/getting-started/partial-plugin-template.cs.md`
@@ -101,8 +96,6 @@
 - `swiftlys2-hotpath-gc-checklist.md` -> `development/profiler/hotpath-gc-checklist.md`
 - `swiftlys2-lifecycle-checklist.md` -> `development/core-events/lifecycle-checklist.md`
 - `swiftlys2-worker-template.cs.md` -> `patterns/background-workers/worker-template.cs.md`
-- `swiftlys2-method-level-plan-template.md` -> `workflows/planning/method-level-plan-template.md`
-- `swiftlys2-audit-report-template.md` -> `workflows/audit/audit-report-template.md`
 
 ## 使用建议
 

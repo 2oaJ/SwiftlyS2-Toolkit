@@ -61,14 +61,14 @@
 - 本工具包不内置完整 API Reference 全量提取，避免体积膨胀。
 - 先看：`./swiftlys2-official-docs-map.md` 中的 API Reference 瘦导航。
 - 再按栏目联网深挖：如 `commands`、`netmessages`、`players`、`schemas`、`services`。
-- 若现有导航仍不足，再把 `https://swiftlys2.net/llms-full.txt` 视为最后兜底全文源；读取前必须先询问用户，且只做局部关键词/分段检索。
+- 若现有导航仍不足，可直接将 `https://swiftlys2.net/llms-full.txt`（或本地快照）作为兜底全文源，仅按关键词或窄段检索，禁止整文件读入上下文。
 
 ### LLM 全量文档
 
 - 地址：`https://swiftlys2.net/llms-full.txt`
 - 内容：SwiftlyS2 官网全部文档（介绍、安装、API Reference、Development 指南、Guides、Porting 指南等）的单文件 LLM 优化版本。
-- 用途：**最后兜底**的 API 查找、全文搜索、接口签名确认与官方示例查阅。
-- 使用约束：读取前必须先询问用户；获得同意后只做局部关键词或分段检索，禁止整文件扫描。
+- 用途：**兜底**的 API 查找、接口签名确认与官方示例查阅。
+- 使用约束：索引导航不足时可直接查阅，仅限关键词定位或窄段读取，禁止整文件扫描。
 
 ## 2. 本工具包 assets 导航
 
@@ -78,7 +78,6 @@
 - Development 主题资产：`../assets/development/`
 - Guides 主题资产：`../assets/guides/`
 - 非官方工程模式：`../assets/patterns/`
-- 工作流模板：`../assets/workflows/`
 
 ## 3. sw2-mdwiki 快速入口
 
